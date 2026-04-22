@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon App de Musculation</title>
+    <style>
+        body {
+            background-color: #121212;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 600px;
+        }
+
+        /* Style commun aux rectangles (Séances) */
+        .seance-card {
+            border: 3px solid transparent;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 40px;
+            background-color: #1e1e1e;
+            text-align: center;
+        }
+
+        /* Titres des séances (Arial, Gras, Italique, Centré) */
+        .seance-title {
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+            font-style: italic;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        /* Sous-titres (Gras, avec :) */
+        .subtitle {
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-top: 15px;
+            display: block;
+            text-align: left;
+        }
+
+        /* Exercices (Italique) */
+        .exercise {
+            font-style: italic;
+            display: block;
+            text-align: left;
+            margin-left: 15px;
+            margin-bottom: 5px;
+            color: #ccc;
+        }
+
+        /* Couleurs Néons Spécifiques */
+        .neon-red {
+            border-color: #ff0000;
+            box-shadow: 0 0 15px #ff0000, inset 0 0 10px #ff0000;
+        }
+        .neon-blue {
+            border-color: #0084ff;
+            box-shadow: 0 0 15px #0084ff, inset 0 0 10px #0084ff;
+        }
+        .neon-green {
+            border-color: #39ff14;
+            box-shadow: 0 0 15px #39ff14, inset 0 0 10px #39ff14;
+        }
+        .neon-yellow {
+            border-color: #ffff00;
+            box-shadow: 0 0 15px #ffff00, inset 0 0 10px #ffff00;
+        }
+
+        h1 { text-align: center; margin-bottom: 50px; }
+    </style>
+</head>
+<body>
+
+    <h1>MON ENTRAÎNEMENT</h1>
+
+    <div class="container">
+        
+        <div class="seance-card neon-red">
+            <span class="seance-title">SÉANCE PUSH (lundi)</span>
+            
+            <span class="subtitle">EXERCICES PECS :</span>
+            <span class="exercise">Machine Dips</span>
+            <span class="exercise">Chest Press Couché</span>
+            <span class="exercise">Pec Fly</span>
+
+            <span class="subtitle">EXERCICES ÉPAULES :</span>
+            <span class="exercise">Développé Militaire</span>
+            <span class="exercise">Élévations Latérales</span>
+
+            <span class="subtitle">EXERCICES TRICEPS :</span>
+            <span class="exercise">Extension Triceps</span>
+            <span class="exercise">Overhead à la Poulie</span>
+        </div>
+
+        <div class="seance-card neon-blue">
+            <span class="seance-title">SÉANCE PULL (mardi)</span>
+            
+            <span class="subtitle">EXERCICES DOS :</span>
+            <span class="exercise">Tirage Vertical (prise large)</span>
+            <span class="exercise">Tirage Vertical (prise serrée)</span>
+            <span class="exercise">Tirage Horizontal</span>
+
+            <span class="subtitle">EXERCICE BICEPS :</span>
+            <span class="exercise">Curl Barre Poulie</span>
+            <span class="exercise">Curl Corde Poulie</span>
+            <span class="exercise">Bayesian Curl</span>
+        </div>
+
+        <div class="seance-card neon-green">
+            <span class="seance-title">SÉANCE UPPER</span>
+            
+            <span class="subtitle">EXERCICE PECS :</span>
+            <span class="exercise">Pec Fly</span>
+
+            <span class="subtitle">EXERCICE DOS :</span>
+            <span class="exercise">Tirage Vertical</span>
+
+            <span class="subtitle">EXERCICE ÉPAULES :</span>
+            <span class="exercise">Élévations Latérales</span>
+
+            <span class="subtitle">EXERCICE BICEPS :</span>
+            <span class="exercise">Curl Barre Poulie</span>
+
+            <span class="subtitle">EXERCICE TRICEPS :</span>
+            <span class="exercise">Extension Triceps</span>
+        </div>
+
+        <div class="seance-card neon-yellow">
+            <span class="seance-title">SÉANCE LEGS</span>
+            
+            <span class="subtitle">EXERCICES JAMBES :</span>
+            <span class="exercise">5 Minutes de Vélo</span>
+            <span class="exercise">Leg Press</span>
+            <span class="exercise">Leg Extension</span>
+            <span class="exercise">Prone Leg Curl</span>
+            <span class="exercise">Machine Adducteur</span>
+
+            <span class="subtitle">EXERCICES ABDOS :</span>
+            <span class="exercise">1 Minute Gainage</span>
+            <span class="exercise">15 Relevées de Jambes</span>
+            <span class="exercise">10 Descente Obliques</span>
+
+            <span class="subtitle">EXERCICES AVANTS-BRAS :</span>
+            <span class="exercise">Curl et Extension Poignets</span>
+        </div>
+
+    </div>
+
+</body>
+</html>
